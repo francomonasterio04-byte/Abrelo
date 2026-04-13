@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ve a dormir</title>
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-size: 40px;
+      font-family: Arial;
+    }
+  </style>
+</head>
+<body>
+  Ve a dormir 😴
+</body>
+</html>
